@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto - AGRO SEED</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<nav class="menu-navegacion">
+
+<div class="menu-header">
+<div class="logo-menu">AGRO SEED</div>
+<div class="menu-toggle" id="menu-toggle">☰</div>
+</div>
+
+<ul id="menu">
+<li><a href="index.html">Inicio</a></li>
+<li><a href="index.html#productos">Productos</a></li>
+<li><a href="index.html#informacion">Información</a></li>
+<li><a href="cosechas.html">Cosechas</a></li>
+<li><a href="contacto.html" class="btn-menu">Contacto</a></li>
+</ul>
+
+</nav>
+
+<main>
+<section class="seccion-contacto">
+
+<h2>Envíanos tu Consulta</h2>
+
+<form action="#" method="POST" class="formulario-contacto">
+
+<div class="campo">
+<label for="nombre">Nombre y Apellido:</label>
+<input type="text" id="nombre" name="nombre" required>
+</div>
+
+<div class="campo">
+<label for="email">Correo Electrónico:</label>
+<input type="email" id="email" name="email" required>
+</div>
+
+<div class="campo">
+<label for="telefono">Número de Teléfono:</label>
+<input type="tel" id="telefono" name="telefono" required>
+</div>
+
+<div class="campo">
+<label for="mensaje">Tu mensaje:</label>
+<textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+</div>
+
+<button type="submit" class="boton-enviar">
+Enviar Consulta
+</button>
+
+</form>
+</section>
+</main>
+
+<footer>
+<div class="footer-contenido">
+
+<p>© 2026 Agro Seed - Roque Pérez, Argentina.</p>
+
+<p>📞 +54 2227 500000</p>
+
+<p>
+✉️ 
+<a href="mailto:agroseed@gmail.com" class="link-mail">
+agroseed@gmail.com
+</a>
+</p>
+
+<a href="https://www.google.com/maps?q=-35.4326,-59.3224"
+target="_blank"
+class="boton-maps">
+📍 Ver ubicación
+</a>
+
+</div>
+</footer>
+
+<a href="https://wa.me/2227564738" class="btn-wsp" target="_blank">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
+</a>
+
+<script>
+const toggle = document.getElementById("menu-toggle");
+const menu = document.getElementById("menu");
+
+toggle.addEventListener("click", () => {
+menu.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>

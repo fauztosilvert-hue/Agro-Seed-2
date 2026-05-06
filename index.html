@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AGRO SEED - Semillas a Granel</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<nav class="menu-navegacion">
+
+<div class="menu-header">
+<div class="logo-menu">AGRO SEED</div>
+<div class="menu-toggle" id="menu-toggle">☰</div>
+</div>
+
+<ul id="menu">
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#productos">Productos</a></li>
+<li><a href="#informacion">Información</a></li>
+<li><a href="cosechas.html">Cosechas</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+</ul>
+
+</nav>
+
+<header id="inicio">
+<div class="logo-contenedor">
+<div class="fondo">
+<img src="logo.png" class="logo-principal" alt="AGRO SEED"></div>
+</div>
+</header>
+
+<main>
+
+<section class="seccion-identidad">
+<div class="contenido-identidad">
+<h2>Compromiso con el Suelo de Roque Pérez</h2>
+
+<p><strong>Agro Seed</strong>, nos enorgullece ofrecer semillas de alta calidad, seleccionadas cuidadosamente para garantizar el éxito de tus cultivos.</p>
+
+<p>No solo vendemos semillas; ofrecemos el respaldo técnico que el productor necesita. Conocemos nuestra tierra, garantizando que cada bolsa rinda al máximo en tu lote.</p>
+
+<p>Somos de la ciudad de Roque Perez, Provincia de Buenos Aires, Argentina, y estamos comprometidos con el desarrollo agrícola de nuestra región.</p>
+
+<a href="contacto.html" class="boton-accion">
+Solicitar Asesoramiento Técnico
+</a>
+
+</div>
+</section>
+
+<section id="productos">
+<h2>Nuestros Productos</h2>
+
+<div class="producto">
+<h3>Trigo Pan (Ciclo Largo)</h3>
+<img src="trigo.png" alt="Semillas de Trigo">
+
+<div class="info-tecnica">
+<p><strong>Descripción:</strong> Variedad de alto potencial de rendimiento, excelente comportamiento en la zona.</p>
+
+<ul>
+<li><strong>Pureza:</strong> 99%</li>
+<li><strong>Germinación:</strong> 95%</li>
+<li><strong>Ciclo:</strong> Largo</li>
+<li><strong>Época de siembra:</strong> Mayo - Junio</li>
+<li><strong>Rinde potencial:</strong> Alto</li>
+<li><strong>Uso:</strong> Panadero</li>
+</ul>
+</div>
+
+<p class="precio-etiqueta">
+<strong>Precio Sugerido:</strong> $2.50/kg
+</p>
+</div>
+
+<div class="producto">
+<h3>Maíz Híbrido Templado</h3>
+<img src="maiz.png" alt="Semillas de Maíz">
+
+<div class="info-tecnica">
+<p><strong>Descripción:</strong> Híbrido de gran estabilidad y excelente comportamiento ante estrés hídrico.</p>
+
+<ul>
+<li><strong>Tipo:</strong> Híbrido templado</li>
+<li><strong>Ciclo:</strong> Intermedio</li>
+<li><strong>Altura de planta:</strong> Media</li>
+<li><strong>Potencial de rinde:</strong> Muy alto</li>
+<li><strong>Tolerancia:</strong> Sequía moderada</li>
+<li><strong>Destino:</strong> Grano / Forraje</li>
+</ul>
+</div>
+
+<p class="precio-etiqueta">
+<strong>Precio Sugerido:</strong> $2.00/kg
+</p>
+</div>
+
+<div class="producto">
+<h3>Soja Grupo IV (Corta)</h3>
+<img src="soja.png" alt="Semillas de Soja">
+
+<div class="info-tecnica">
+<p><strong>Descripción:</strong> Variedad de crecimiento indeterminado ideal para siembras de segunda.</p>
+
+<ul>
+<li><strong>Grupo:</strong> IV corto</li>
+<li><strong>Crecimiento:</strong> Indeterminado</li>
+<li><strong>Época:</strong> Noviembre - Diciembre</li>
+<li><strong>Tecnología:</strong> RR</li>
+<li><strong>Altura:</strong> Media</li>
+<li><strong>Potencial:</strong> Alto</li>
+</ul>
+</div>
+
+<p class="precio-etiqueta">
+<strong>Precio Sugerido:</strong> $1.80/kg
+</p>
+</div>
+
+</section>
+
+<section id="informacion">
+<div class="contenido-identidad">
+<h2>Información sobre mí</h2>
+
+<p><strong>Agro Seed</strong> es un emprendimiento ubicado en Roque Pérez, Buenos Aires, dedicado a la venta de semillas a granel.</p>
+
+<p>Brindamos asesoramiento técnico y trabajamos con semillas seleccionadas para lograr el mejor rendimiento en cada cultivo.</p>
+
+<p>Atención directa con el productor y precios competitivos.</p>
+
+<p>Contamos con años de experiencia en el rubro.</p>
+
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="footer-contenido">
+
+<p>© 2026 Agro Seed - Roque Pérez, Argentina.</p>
+
+<p>📞 +54 2227 500000</p>
+
+<p>
+✉️ 
+<a href="mailto:agroseed@gmail.com" class="link-mail">
+agroseed@gmail.com
+</a>
+</p>
+
+<a href="https://www.google.com/maps?q=-35.4326,-59.3224"
+target="_blank"
+class="boton-maps">
+📍 Ver ubicación
+</a>
+<div class="mapa">
+<iframe 
+src="https://www.google.com/maps?q=-35.4326,-59.3224&output=embed"
+width="100%" 
+height="300" 
+style="border:0; margin-top:15px; border-radius:10px;" 
+allowfullscreen="" 
+loading="lazy">
+</iframe>
+</div>
+
+</div>
+</footer>
+
+<script>
+const toggle = document.getElementById("menu-toggle");
+const menu = document.getElementById("menu");
+
+toggle.addEventListener("click", () => {
+menu.classList.toggle("active");
+});
+</script>
+
+</body>
+</html>
